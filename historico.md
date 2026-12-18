@@ -10,3 +10,12 @@ Cada post tem: data · tema do dia · assunto. Use para não repetir assuntos.
 - 2026-12-19 · Checklist · 5 dicas para uma sessão mais organizada
 - 2026-12-20 · Conversa · Na sua Câmara, a votação ainda é no papel? (A/B)
 - 2026-12-21 · Dica do Vereador · Pequeno x Grande Expediente
+
+## Semana de 22 a 28/12/2026
+- 2026-12-22 · Por dentro do LegisVote360 · Painel ao Vivo: a votação no telão (layout PainelAoVivo)
+- 2026-12-23 · Transparência · Informação pública é direito seu: acesse, acompanhe, participe (Portal Legis) (layout AcessoCidadao)
+- 2026-12-24 · Legibô explica · O que é votação nominal (layout VotacaoNominal)
+- 2026-12-25 · Solução Inteligente · Conferência de presença no papel → controle de quórum (layout ProblemaSolucao)
+- 2026-12-26 · Checklist · Fechando o ano legislativo: 5 tarefas (layout ChecklistAno)
+- 2026-12-27 · Conversa · Em 2027, o que sua Câmara quer melhorar primeiro? A agilidade no plenário / B transparência (layout EnqueteAno)
+- 2026-12-28 · Dica do Vereador · Questão de ordem: quando e como usar (layout QuestaoOrdem)
