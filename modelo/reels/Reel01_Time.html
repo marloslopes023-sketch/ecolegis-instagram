@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel 01: conheça o time do Ecossistema Legis</title>
+<!-- Motion 1080x1920. Renderizado quadro a quadro por render_reel.py chamando window.render(t). -->
+<style>
+/*FONTS*/
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A1B45}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
+ background:radial-gradient(900px 700px at 80% 15%,rgba(30,79,224,.55),transparent 70%),radial-gradient(800px 800px at 10% 85%,rgba(61,213,243,.18),transparent 70%),#0A1B45}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(157,192,255,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(157,192,255,.07) 2px,transparent 2px);background-size:90px 90px}
+.a{position:absolute;will-change:transform,opacity}
+.m{display:block;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.lbl{font-family:Poppins,sans-serif;font-weight:600;font-size:30px;letter-spacing:6px;color:#9DC0FF;display:flex;align-items:center;gap:16px}
+.dot{width:16px;height:16px;border-radius:8px;background:#3DD5F3}
+h1,h2{margin:0;font-family:Poppins,sans-serif;font-weight:800;letter-spacing:-2px;line-height:1.04}
+h1{font-size:100px}h2{font-size:88px}
+.sub{font-size:40px;line-height:1.35;color:#C9D8FF;margin-top:22px}
+.chip{display:flex;align-items:center;gap:22px;background:#FFFFFF;color:#0A1B45;border-radius:30px;padding:26px 30px;font-family:Poppins,sans-serif;font-weight:700;font-size:36px;line-height:1.15;box-shadow:0 16px 36px rgba(0,0,0,.25)}
+.chip.dk{background:#1E4FE0;color:#fff}
+.ic{width:64px;height:64px;flex-shrink:0;border-radius:20px;background:#EAF1FF;display:flex;align-items:center;justify-content:center}
+.dk .ic{background:#0A1B45}
+.cta{display:inline-flex;align-items:center;gap:18px;background:#3DD5F3;color:#0A1B45;border-radius:999px;padding:22px 40px;font-family:Poppins,sans-serif;font-weight:700;font-size:40px}
+.hdl{font-family:Poppins,sans-serif;font-weight:600;font-size:30px;color:#9DC0FF}
+</style>
+</head>
+<body>
+<div id="st">
+<div id="grid"></div>
+
+<div class="a" id="t1" style="left:90px;top:250px;width:900px">
+ <p class="lbl" style="margin:0 0 30px"><span class="dot"></span>ECOSSISTEMA LEGIS</p>
+ <h1>Conheça o time do Ecossistema Legis</h1>
+</div>
+
+<div class="a" id="t2" style="left:90px;top:250px;width:900px">
+ <p class="lbl" style="margin:0 0 30px"><span class="dot"></span>NO PLENÁRIO</p>
+ <h2>LegisVote360</h2>
+ <p class="sub">A sessão mais ágil, do voto ao telão.</p>
+</div>
+<div class="a" id="c2" style="left:560px;top:760px;width:460px;display:flex;flex-direction:column;gap:26px">
+ <div class="chip" data-i="0"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1E4FE0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span>Voto eletrônico</div>
+ <div class="chip dk" data-i="1"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#3DD5F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>Painel ao Vivo no telão</div>
+ <div class="chip" data-i="2"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1E4FE0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>Tribuna pelo celular</div>
+ <div class="chip dk" data-i="3"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#3DD5F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 11l2 2 4-4"/></svg></span>Controle de quórum</div>
+</div>
+
+<div class="a" id="t3" style="left:90px;top:250px;width:900px">
+ <p class="lbl" style="margin:0 0 30px"><span class="dot"></span>PARA O CIDADÃO</p>
+ <h2>Portal Legis</h2>
+ <p class="sub">A Câmara mais perto de quem ela representa.</p>
+</div>
+<div class="a" id="c3" style="left:70px;top:820px;width:470px;display:flex;flex-direction:column;gap:26px">
+ <div class="chip" data-i="0"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1E4FE0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Transparência</div>
+ <div class="chip dk" data-i="1"><span class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#3DD5F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9.5 10v9M14.5 10v9M19 10v9M3 21h18"/></svg></span>Acesso do cidadão à Câmara</div>
+</div>
+
+<div class="a" id="t4" style="left:90px;top:250px;width:900px">
+ <p class="lbl" style="margin:0 0 30px"><span class="dot"></span>JUNTOS</p>
+ <h2>Um Legislativo mais ágil e transparente.</h2>
+</div>
+<div class="a" id="k4" style="left:90px;top:690px;width:900px;display:flex;align-items:center;justify-content:space-between">
+ <span class="cta">legisvote360.com</span><span class="hdl">@ecolegis360</span>
+</div>
+
+<img class="a m" id="lv" src="mascotes/legisvote360.png" alt="Robô mascote do LegisVote360">
+<img class="a m" id="lb" src="mascotes/legibo.png" alt="Legibô, mascote do Portal Legis">
+</div>
+<script>
+{
+const D=14;window.DURATION=D;
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const cl=x=>Math.max(0,Math.min(1,x));
+// keyframes [t,{x,y,w,o}]
+const K={
+ lv:[[0,{x:110,y:1500,w:420,o:0}],[0.7,{x:110,y:900,w:420,o:1}],[3.0,{x:110,y:900,w:420,o:1}],[3.7,{x:40,y:760,w:480,o:1}],[7.1,{x:40,y:760,w:480,o:1}],[7.8,{x:-620,y:760,w:480,o:1}],[10.4,{x:-620,y:900,w:420,o:1}],[11.1,{x:110,y:900,w:420,o:1}],[D,{x:110,y:900,w:420,o:1}]],
+ lb:[[0,{x:540,y:1500,w:430,o:0}],[0.15,{x:540,y:1500,w:430,o:0}],[0.85,{x:540,y:900,w:430,o:1}],[3.0,{x:540,y:900,w:430,o:1}],[3.7,{x:1180,y:900,w:430,o:1}],[7.1,{x:1180,y:780,w:470,o:1}],[7.8,{x:570,y:780,w:470,o:1}],[10.4,{x:570,y:780,w:470,o:1}],[11.1,{x:540,y:900,w:430,o:1}],[D,{x:540,y:900,w:430,o:1}]]
+};
+function kf(L,t){let i=0;while(i<L.length-2&&t>L[i+1][0])i++;const[a,A]=L[i],[b,B]=L[i+1];const p=io(cl((t-a)/(b-a))),r={};for(const k in A)r[k]=A[k]+(B[k]-A[k])*p;return r}
+// texto: entra em a, sai em b
+function win(t,a,b,f=.5){return Math.min(io(cl((t-a)/f)),1-io(cl((t-(b-f))/f)))}
+const $=id=>document.getElementById(id);
+function txt(id,t,a,b,dy=50){const v=win(t,a,b);const e=$(id);e.style.opacity=v;e.style.transform=`translateY(${(1-v)*dy}px)`}
+function chips(id,t,a,b){const e=$(id);e.querySelectorAll('.chip').forEach(c=>{const i=+c.dataset.i;const v=win(t,a+i*.28,b,.45);c.style.opacity=v;c.style.transform=`translateX(${(1-v)*80}px) scale(${.9+.1*v})`})}
+window.render=function(t){
+ for(const [id,ph] of [['lv',0],['lb',1.7]]){const s=kf(K[id],t);const e=$(id);const fl=Math.sin(t*2.4+ph)*12;const rot=Math.sin(t*1.6+ph)*1.6;
+  e.style.width=s.w+'px';e.style.opacity=s.o;e.style.transform=`translate(${s.x}px,${s.y+fl}px) rotate(${rot}deg)`}
+ txt('t1',t,0.3,3.2);
+ txt('t2',t,3.6,7.3);chips('c2',t,4.0,7.3);
+ txt('t3',t,7.7,10.6);chips('c3',t,8.1,10.6);
+ txt('t4',t,11.0,D+1);txt('k4',t,11.5,D+1,30);
+};
+window.render(0);
+}
+</script>
+</body>
+</html>
