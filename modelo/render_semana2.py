@@ -17,8 +17,9 @@ with sync_playwright() as p:
     h=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]*>',f'<style>{ff}</style>',h)
     h=re.sub(r'<script type="text/x-dc".*?</script>','',h,flags=re.S)
     for t in ('<x-dc>','</x-dc>','<helmet>','</helmet>'): h=h.replace(t,'')
+    h=h.replace('src="mascotes/','src="file://'+str(src/'mascotes')+'/')
     tmp=tmpd/f'{n}.html'; tmp.write_text(h)
-    pg.goto('file://'+str(tmp)); pg.wait_for_timeout(400)
+    pg.goto('file://'+str(tmp)); pg.wait_for_load_state('load'); pg.wait_for_timeout(500)
     # checa overflow: algum elemento ultrapassa o quadro?
     over=pg.evaluate("""()=>{const r=[];document.querySelectorAll('body *').forEach(e=>{const b=e.getBoundingClientRect();if(e.closest('svg[aria-hidden]')&&e.tagName!=='svg')return;if((b.bottom>1350.5||b.right>1080.5)&&!(e.style.position==='absolute'))r.push(e.tagName+':'+(e.textContent||'').slice(0,30))});return r}""")
     pg.screenshot(path=str(out/f'{d}.png'),clip={'x':0,'y':0,'width':1080,'height':1350})

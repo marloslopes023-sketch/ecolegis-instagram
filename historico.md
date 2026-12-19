@@ -2,6 +2,8 @@
 
 Cada post tem: data · tema do dia · assunto. Use para não repetir assuntos.
 
+Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/mascotes/ — legisvote360.png (robô do LegisVote360: temas de plenário, votação, quórum, tribuna) e legibo.png (Legibô, mascote do Portal Legis: transparência, cidadão e o quadro "Legibô explica"). Não redesenhe os mascotes em SVG.
+
 ## Semana de 15 a 21/12/2026
 - 2026-12-15 · Apresentação · Ecossistema Legis = LegisVote360 + Portal Legis
 - 2026-12-16 · Transparência · A Câmara na palma da mão (Portal Legis)
@@ -19,3 +21,4 @@ Cada post tem: data · tema do dia · assunto. Use para não repetir assuntos.
 - 2026-12-26 · Checklist · Fechando o ano legislativo: 5 tarefas (layout ChecklistAno)
 - 2026-12-27 · Conversa · Em 2027, o que sua Câmara quer melhorar primeiro? A agilidade no plenário / B transparência (layout EnqueteAno)
 - 2026-12-28 · Dica do Vereador · Questão de ordem: quando e como usar (layout QuestaoOrdem)
+- Obs.: artes da semana refeitas em 18/12 com os mascotes oficiais (LegisVote360 nos dias 22, 25, 26, 27 e 28; Legibô nos dias 23, 24 e 27)
