@@ -27,3 +27,6 @@ Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/ma
 - reel-01-conheca-o-time.mp4 · Apresentação dos mascotes: LegisVote360 no plenário (voto eletrônico, Painel ao Vivo, tribuna pelo celular, controle de quórum) e Legibô no Portal Legis (transparência, acesso do cidadão). 14 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel01_Time.html, gerado com modelo/render_reel.py. Agendado para 2026-12-23 às 18:00.
 
 Cadência: 1 Reel por semana, na quarta às 18:00. A partir de agora, os Reels apresentam as páginas do sistema a partir dos prints em prints/ (veja prints/README.md).
+
+## Datas especiais
+- 2026-12-24 · Feliz Natal · Os dois mascotes com touca de Papai Noel (arte em especiais/, fonte modelo/Natal.html, gerada com modelo/render_natal.py)

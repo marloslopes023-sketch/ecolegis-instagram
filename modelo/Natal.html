@@ -1,0 +1,76 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Feliz Natal 2026</title>
+<style>
+@font-face{font-family:Pacifico;src:url(fontes/pacifico-latin-400-normal.woff2)}
+body{margin:0}
+#q{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 900px 700px at 50% 62%,#2358d8 0%,#12348f 42%,#0A1B45 100%);font-family:Inter,sans-serif;color:#fff}
+#q>canvas,#q>svg{position:absolute;left:0;top:0}
+.m{position:absolute}.m img{display:block;width:100%;position:relative}
+.m canvas{position:absolute}
+.t{position:absolute;left:0;right:0;text-align:center;margin:0}
+</style>
+<div id="q">
+<canvas id="bg" width="1080" height="1350"></canvas>
+<p class="t" style="top:104px;font:600 25px Poppins;letter-spacing:7px;color:#C9D8FF">ECOSSISTEMA LEGIS</p>
+<h1 class="t" style="top:130px;font:400 160px/1.25 Pacifico;color:#fff;text-shadow:0 6px 30px rgba(5,14,45,.55)">Feliz Natal!</h1>
+<p class="t" style="top:346px;font:500 34px/1.42 Poppins;color:#EAF1FF">Que a união, a esperança e a paz<br>estejam presentes em cada lar.</p>
+<div class="m" id="a" style="left:92px;top:612px;width:400px"><img src="mascotes/legisvote360.png" alt=""></div>
+<div class="m" id="b" style="left:570px;top:614px;width:420px"><img src="mascotes/legibo.png" alt=""></div>
+<canvas id="fg" width="1080" height="1350"></canvas>
+<p class="t" style="bottom:42px;font:600 27px Poppins;color:#12348f">@ecolegis360</p>
+</div>
+<script>
+let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647, r=(a,b)=>a+R()*(b-a);
+function fur(c,x,y,rx,ry,n,len){ // tufo de pelúcia com luz vinda do alto à esquerda
+  for(let i=0;i<n;i++){const a=r(0,6.283),d=Math.sqrt(R());const px=x+Math.cos(a)*d*rx,py=y+Math.sin(a)*d*ry;
+    const l=(-(px-x)/rx*.35-(py-y)/ry*.9)*.5+.5, v=Math.max(0,Math.min(1,l*.9+r(-.05,.25)));
+    c.strokeStyle=`rgb(${168+87*v|0},${184+71*v|0},${218+37*v|0})`;c.lineWidth=r(1,2.2);
+    const o=Math.atan2(py-y,px-x)+r(-.8,.8),L=len*r(.5,1.1);
+    c.beginPath();c.moveTo(px,py);c.quadraticCurveTo(px+Math.cos(o)*L*.6,py+Math.sin(o)*L*.6,px+Math.cos(o+.4)*L,py+Math.sin(o+.4)*L);c.stroke();}
+}
+function hat(){ // 700x560, aba centrada em (330,440), ponta caindo para a direita
+  const k=document.createElement('canvas');k.width=1400;k.height=1120;const c=k.getContext('2d');c.scale(2,2);c.lineCap='round';
+  const p=new Path2D('M168 450 C172 330 215 165 335 112 C430 72 545 128 598 262 C606 286 580 300 562 280 C540 246 512 226 484 226 C478 300 490 380 492 450 C390 395 270 395 168 450Z');
+  const g=c.createLinearGradient(190,150,540,430);g.addColorStop(0,'#ff4a48');g.addColorStop(.4,'#df1f2b');g.addColorStop(1,'#8d0a1c');
+  c.fillStyle=g;c.fill(p);c.save();c.clip(p);
+  const st=(d,w,col,b)=>{c.filter=`blur(${b}px)`;c.strokeStyle=col;c.lineWidth=w;c.stroke(new Path2D(d))};
+  st('M484 222 C440 226 420 260 414 330',30,'rgba(95,0,18,.6)',12);
+  st('M484 226 C478 300 490 380 492 450',44,'rgba(85,0,18,.6)',16);
+  st('M590 280 C560 215 520 190 470 196',24,'rgba(100,0,18,.55)',12);
+  st('M330 150 C270 200 235 280 226 380',34,'rgba(255,150,140,.55)',18);
+  st('M380 118 C460 108 520 150 552 205',16,'rgba(255,160,150,.5)',10);
+  st('M350 210 C320 260 318 310 330 370',14,'rgba(110,0,20,.35)',10);
+  st('M160 440 C270 385 390 385 500 440',50,'rgba(80,0,16,.6)',14);
+  c.restore();c.filter='none';
+  for(let i=0;i<=30;i++){const t=i/30,x=(1-t)*(1-t)*158+2*t*(1-t)*330+t*t*502,y=(1-t)*(1-t)*456+2*t*(1-t)*392+t*t*456;c.fillStyle='#c3cfe8';c.beginPath();c.arc(x,y,27,0,7);c.fill();}
+  for(let j=0;j<3;j++)for(let i=0;i<=30;i++){const t=i/30,x=(1-t)*(1-t)*158+2*t*(1-t)*330+t*t*502,y=(1-t)*(1-t)*456+2*t*(1-t)*392+t*t*456;fur(c,x,y,24,29,110,13);}
+  c.fillStyle='#c3cfe8';c.beginPath();c.arc(588,300,36,0,7);c.fill();fur(c,588,300,38,38,2600,15);
+  return k;
+}
+const H=hat();
+// posiciona: (cx,cy)=centro da aba na imagem do mascote, w=largura da aba, giro em graus, espelho
+function put(id,natW,cx,cy,w,rot,flip){const el=document.getElementById(id),W=parseFloat(el.style.width),k=W/natW,sc=w*k/390;
+  const c=document.createElement('canvas');c.width=1400;c.height=1120;c.getContext('2d').drawImage(H,0,0);
+  c.style.cssText=`width:700px;height:560px;left:${cx*k-330}px;top:${cy*k-430}px;transform-origin:330px 430px;transform:rotate(${rot}deg) scale(${flip?-sc:sc},${sc});filter:drop-shadow(0 ${9/sc}px ${7/sc}px rgba(5,14,45,.4))`;el.append(c);}
+put('a',590,322,78,345,7,true);
+put('b',620,303,150,345,0,false);
+// fundo: luzes desfocadas, estrelas, morros de neve
+const b=bg.getContext('2d');
+for(let i=0;i<34;i++){const x=r(0,1080),y=r(470,1130),R0=r(14,46),col=['255,200,87','120,170,255','80,220,130','255,120,110'][i%4];const g=b.createRadialGradient(x,y,R0*.55,x,y,R0);const a=r(.07,.2);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(.85,`rgba(${col},${a*1.2})`);g.addColorStop(1,`rgba(${col},0)`);b.fillStyle=g;b.fillRect(x-R0,y-R0,2*R0,2*R0);}
+// cordão de luzes no topo
+b.strokeStyle='#071230';b.lineWidth=4;const L=[];
+for(const [x0,x1] of [[-40,360],[360,720],[720,1120]]){b.beginPath();b.moveTo(x0,8);b.quadraticCurveTo((x0+x1)/2,104,x1,8);b.stroke();for(let t=.1;t<1;t+=.16)L.push([(1-t)*(1-t)*x0+2*t*(1-t)*(x0+x1)/2+t*t*x1,(1-t)*(1-t)*8+2*t*(1-t)*104+t*t*8]);}
+L.forEach(([x,y],i)=>{const col=['#FFC857','#FF5A55','#46D67A','#6FB1FF'][i%4];b.save();b.shadowColor=col;b.shadowBlur=34;b.fillStyle=col;for(let q=0;q<2;q++){b.beginPath();b.ellipse(x,y+17,8,12,0,0,7);b.fill();}b.restore();b.fillStyle='#071230';b.fillRect(x-5,y-2,10,9);b.fillStyle='rgba(255,255,255,.75)';b.beginPath();b.ellipse(x-3,y+13,2,4,.3,0,7);b.fill();});
+// pinheiros
+function pine(x,y,h,a){for(let i=0;i<5;i++){const w=h*(.13+.075*i),ty=y-h+i*h*.17;b.fillStyle=`rgba(${8+i*2},${48+i*5},${74+i*4},${a})`;b.beginPath();b.moveTo(x,ty);b.quadraticCurveTo(x+w*.4,ty+h*.2,x+w,ty+h*.3);b.quadraticCurveTo(x,ty+h*.36,x-w,ty+h*.3);b.quadraticCurveTo(x-w*.4,ty+h*.2,x,ty);b.fill();}}
+pine(40,1190,430,1);pine(1050,1190,470,1);pine(538,1150,330,.85);
+function hill(c,y,amp,ph,c0,c1){const g=c.createLinearGradient(0,y-40,0,1350);g.addColorStop(0,c0);g.addColorStop(1,c1);c.fillStyle=g;c.beginPath();c.moveTo(0,1350);for(let x=0;x<=1080;x+=6)c.lineTo(x,y+Math.sin(x/1080*5+ph)*amp);c.lineTo(1080,1350);c.fill();}
+hill(b,1135,20,1,'#a9c2f5','#7fa0e6');hill(b,1172,14,3.6,'#f6f9ff','#c4d5fb');
+// sombras no chão
+for(const [x,y,w] of [[295,1210,185],[775,1210,170]]){b.save();b.translate(x,y);b.scale(1,.15);const g=b.createRadialGradient(0,0,10,0,0,w);g.addColorStop(0,'rgba(18,52,143,.6)');g.addColorStop(1,'rgba(18,52,143,0)');b.fillStyle=g;b.fillRect(-w,-w,2*w,2*w);b.restore();}
+// frente: presentes + neve caindo
+const f=fg.getContext('2d');
+function gift(x,y,w,h,c0,c1,rib){f.save();f.shadowColor='rgba(10,27,69,.45)';f.shadowBlur=16;f.shadowOffsetY=7;let g=f.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,c0);g.addColorStop(1,c1);f.fillStyle=g;f.beginPath();f.roundRect(x,y,w,h,8);f.fill();f.shadowBlur=6;f.shadowOffsetY=3;f.beginPath();f.roundRect(x-6,y-4,w+12,h*.26,7);f.fill();f.restore();
+ f.fillStyle=rib;f.fillRect(x+w/2-w*.075,y-4,w*.15,h+4);f.strokeStyle=rib;f.lineWidth=w*.085;f.lineJoin='round';for(const d of [-1,1]){f.beginPath();f.moveTo(x+w/2,y-6);f.bezierCurveTo(x+w/2+d*w*.5,y-w*.5,x+w/2+d*w*.55,y+2,x+w/2,y-6);f.stroke();}f.beginPath();f.arc(x+w/2,y-8,w*.075,0,7);f.fill();}
+gift(478,1140,92,84,'#2fc765','#0d7d3b','#fff');gift(548,1172,74,62,'#ff4a48','#a50f22','#FFC857');
+for(let i=0;i<150;i++){const x=r(0,1080),y=r(60,1330),z=r(1.2,5);if(x>80&&x<1010&&y>95&&y<465)continue;if(y>640&&y<1000&&x>150&&x<950&&z>2.6)continue;f.fillStyle=`rgba(255,255,255,${r(.35,.9)})`;f.beginPath();f.arc(x,y,z,0,7);f.fill();}
+</script></html>
