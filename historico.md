@@ -23,8 +23,19 @@ Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/ma
 - 2026-12-28 · Dica do Vereador · Questão de ordem: quando e como usar (layout QuestaoOrdem)
 - Obs.: artes da semana refeitas em 18/12 com os mascotes oficiais (LegisVote360 nos dias 22, 25, 26, 27 e 28; Legibô nos dias 23, 24 e 27)
 
+## Semana de 29/12/2026 a 04/01/2027
+- 2026-12-29 · Por dentro do LegisVote360 · Inscrição na tribuna pelo celular (layout TribunaCelular) · LegisVote360
+- 2026-12-30 · Transparência · Por que a transparência fortalece a Câmara: confiança, participação, prestação de contas (layout TransparenciaConfianca) · Legibô
+- 2026-12-31 · Legibô explica · Legislatura x sessão legislativa (layout Legislatura) · Legibô
+- 2027-01-01 · Solução Inteligente · Contagem de votos à mão → voto eletrônico (layout ContagemVotos) · LegisVote360
+- 2027-01-02 · Checklist · Começando o ano legislativo: 5 passos (layout ChecklistInicio) · LegisVote360
+- 2027-01-03 · Conversa · Como você prefere acompanhar a Câmara? A ao vivo na sessão / B pelo Portal Legis (layout EnqueteAcompanhar) · os dois
+- 2027-01-04 · Dica do Vereador · Aparte: como intervir no discurso de um colega (layout Aparte) · LegisVote360
+- Obs.: layouts gerados por modelo/gerar_layouts_semana3.py e renderizados com modelo/render_semana3.py
+
 ## Reels (motions com os mascotes)
 - reel-01-conheca-o-time.mp4 · Apresentação dos mascotes: LegisVote360 no plenário (voto eletrônico, Painel ao Vivo, tribuna pelo celular, controle de quórum) e Legibô no Portal Legis (transparência, acesso do cidadão). 14 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel01_Time.html, gerado com modelo/render_reel.py. Agendado para 2026-12-23 às 18:00.
+- reel-02-ordem-do-dia.mp4 · Legibô explica a Ordem do Dia (parte da sessão em que as matérias são discutidas e votadas), com o LegisVote360 na votação (voto eletrônico, Painel ao Vivo) e dica do Regimento Interno. Feito só com os mascotes porque prints/ não tinha páginas. 16 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel02_OrdemDoDia.html. Agendado para 2026-12-30 às 18:00.
 
 Cadência: 1 Reel por semana, na quarta às 18:00. A partir de agora, os Reels apresentam as páginas do sistema a partir dos prints em prints/ (veja prints/README.md).
 
