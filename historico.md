@@ -2,6 +2,8 @@
 
 Cada post tem: data · tema do dia · assunto. Use para não repetir assuntos.
 
+Regra (desde 25/12/2026): os vereadores usam o sistema pelo TABLET. Nunca escreva "celular" nas artes, legendas ou Reels: use "tablet" (ex.: inscrição na tribuna pelo tablet).
+
 Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/mascotes/ — legisvote360.png (robô do LegisVote360: temas de plenário, votação, quórum, tribuna) e legibo.png (Legibô, mascote do Portal Legis: transparência, cidadão e o quadro "Legibô explica"). Não redesenhe os mascotes em SVG.
 
 ## Semana de 15 a 21/12/2026
@@ -24,7 +26,7 @@ Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/ma
 - Obs.: artes da semana refeitas em 18/12 com os mascotes oficiais (LegisVote360 nos dias 22, 25, 26, 27 e 28; Legibô nos dias 23, 24 e 27)
 
 ## Semana de 29/12/2026 a 04/01/2027
-- 2026-12-29 · Por dentro do LegisVote360 · Inscrição na tribuna pelo celular (layout TribunaCelular) · LegisVote360
+- 2026-12-29 · Por dentro do LegisVote360 · Inscrição na tribuna pelo tablet (layout TribunaTablet) · LegisVote360
 - 2026-12-30 · Transparência · Por que a transparência fortalece a Câmara: confiança, participação, prestação de contas (layout TransparenciaConfianca) · Legibô
 - 2026-12-31 · Legibô explica · Legislatura x sessão legislativa (layout Legislatura) · Legibô
 - 2027-01-01 · Solução Inteligente · Contagem de votos à mão → voto eletrônico (layout ContagemVotos) · LegisVote360

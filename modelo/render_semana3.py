@@ -8,7 +8,7 @@ F='/home/claude/fontpkg/node_modules/@fontsource/%s/files/%s-latin-%s-normal.wof
 ff=''.join(f"@font-face{{font-family:Poppins;font-weight:{w};src:url(file://{F%('poppins','poppins',w)}) format('woff2')}}" for w in (500,600,700,800))
 ff+=''.join(f"@font-face{{font-family:Inter;font-weight:{w};src:url(file://{F%('inter','inter',w)}) format('woff2')}}" for w in (400,500,600))
 ff+="@font-face{font-family:Inter;font-weight:700;src:url(file://%s) format('woff2')}"%(F%('inter','inter',600))
-posts=[('2026-12-29','TribunaCelular'),('2026-12-30','TransparenciaConfianca'),('2026-12-31','Legislatura'),('2027-01-01','ContagemVotos'),('2027-01-02','ChecklistInicio'),('2027-01-03','EnqueteAcompanhar'),('2027-01-04','Aparte')]
+posts=[('2026-12-29','TribunaTablet'),('2026-12-30','TransparenciaConfianca'),('2026-12-31','Legislatura'),('2027-01-01','ContagemVotos'),('2027-01-02','ChecklistInicio'),('2027-01-03','EnqueteAcompanhar'),('2027-01-04','Aparte')]
 with sync_playwright() as p:
   b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350})
   for d,n in posts:

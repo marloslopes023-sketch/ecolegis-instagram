@@ -35,24 +35,23 @@ LEGIBO='<img src="mascotes/legibo.png" alt="Legibô, mascote do Portal Legis" st
 CHECK='<path d="M5 12.5l4.5 4.5L19 7.5"/>'
 DOC='<path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/>'
 L={}
-# 29/12 Tribuna pelo celular
-L['TribunaCelular']=('Por dentro do LegisVote360: inscrição na tribuna pelo celular',f'''<div style="width: 1080px; height: 1350px; box-sizing: border-box; position: relative; overflow: hidden; background: #EAF1FF; font-family: Inter, sans-serif; color: #0A1B45; padding: 88px; display: flex; flex-direction: column; gap: 36px">
+# 29/12 Tribuna pelo tablet
+L['TribunaTablet']=('Por dentro do LegisVote360: inscrição na tribuna pelo tablet',f'''<div style="width: 1080px; height: 1350px; box-sizing: border-box; position: relative; overflow: hidden; background: #EAF1FF; font-family: Inter, sans-serif; color: #0A1B45; padding: 88px; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; align-items: center; gap: 16px"><div style="width: 14px; height: 14px; border-radius: 7px; background: #1E4FE0"></div><p style="margin: 0; {P}; font-weight: 600; font-size: 26px; letter-spacing: 6px; color: #1E4FE0">POR DENTRO DO LEGISVOTE360</p></div>
-<h1 style="margin: 0; {P}; font-weight: 800; font-size: 80px; line-height: 1.05; letter-spacing: -1.5px">Inscrição na tribuna pelo celular.</h1>
-<p style="margin: 0; font-size: 32px; line-height: 1.45; color: #33416B; max-width: 860px">Sem lista de papel: o vereador se inscreve para falar direto do celular.</p>
+<h1 style="margin: 0; {P}; font-weight: 800; font-size: 80px; line-height: 1.05; letter-spacing: -1.5px">Inscrição na tribuna pelo tablet.</h1>
+<p style="margin: 0; font-size: 32px; line-height: 1.45; color: #33416B; max-width: 860px">Sem lista de papel: o vereador se inscreve para falar direto do tablet.</p>
 <div style="display: flex; gap: 20px">
-<div style="display: flex; align-items: center; gap: 18px; background: #FFFFFF; border-radius: 24px; padding: 22px 26px">{svg('<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>','#1E4FE0',40)}<p style="margin: 0; font-size: 27px; line-height: 1.35">Inscrição direto do celular</p></div>
+<div style="display: flex; align-items: center; gap: 18px; background: #FFFFFF; border-radius: 24px; padding: 22px 26px">{svg('<rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/>','#1E4FE0',40)}<p style="margin: 0; font-size: 27px; line-height: 1.35">Inscrição direto do tablet</p></div>
 <div style="display: flex; align-items: center; gap: 18px; background: #FFFFFF; border-radius: 24px; padding: 22px 26px">{svg(DOC,'#1E4FE0',40)}<p style="margin: 0; font-size: 27px; line-height: 1.35">Adeus à lista de papel</p></div>
 </div>
 <div style="display: flex; align-items: flex-end; gap: 40px; margin-top: auto">
-<div style="width: 380px; flex-shrink: 0; box-sizing: border-box; background: #0A1B45; border-radius: 52px; padding: 18px; box-shadow: 0 24px 48px rgba(10,27,69,0.25)">
-<div style="background: #FFFFFF; border-radius: 36px; padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 18px">
-<div style="width: 90px; height: 10px; border-radius: 5px; background: #D5E2FF; align-self: center"></div>
+<div style="width: 500px; flex-shrink: 0; box-sizing: border-box; background: #0A1B45; border-radius: 40px; padding: 26px; box-shadow: 0 24px 48px rgba(10,27,69,0.25)">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 30px 32px 32px; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; {P}; font-weight: 700; font-size: 30px; color: #0A1B45">Tribuna</p>
 <div style="display: flex; align-items: center; gap: 16px; background: #EAF1FF; border-radius: 20px; padding: 18px 20px"><div style="width: 44px; height: 44px; border-radius: 22px; background: #9DB5EE"></div><div style="flex: 1; display: flex; flex-direction: column; gap: 10px"><div style="width: 70%; height: 12px; border-radius: 6px; background: #9DB5EE"></div><div style="width: 45%; height: 12px; border-radius: 6px; background: #D5E2FF"></div></div></div>
 <p style="margin: 8px 0 0; display: flex; align-items: center; justify-content: center; gap: 12px; background: #1E4FE0; color: #FFFFFF; border-radius: 999px; padding: 20px; {P}; font-weight: 700; font-size: 26px">{svg(CHECK,'#3DD5F3',30,2.6)}Inscrever-me</p>
 </div></div>
-<div style="width: 300px"></div>
+<div style="width: 200px"></div>
 </div>
 {ROBO % 'width: 320px; position: absolute; right: 110px; bottom: 132px'}
 <div style="display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #33416B"><p style="margin: 0; font-weight: 600">@ecolegis360</p><p style="margin: 0">legisvote360.com</p></div>
