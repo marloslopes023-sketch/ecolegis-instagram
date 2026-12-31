@@ -44,4 +44,4 @@ Cadência: 1 Reel por semana, na quarta às 18:00. A partir de agora, os Reels a
 ## Datas especiais
 - 2026-12-24 · Feliz Natal · Os dois mascotes com touca de Papai Noel (arte em especiais/, fonte modelo/Natal.html, gerada com modelo/render_natal.py)
 - 2027-01-01 · Feliz Ano Novo · "Feliz Ano Novo! 2027" com os dois mascotes de chapéu de festa e fogos (arte em especiais/2027-01-01-feliz-ano-novo.png, fonte modelo/AnoNovo.html, gerada com modelo/render_anonovo.py)
-- 2027-01-01 · Feliz Ano Novo (motion) · Os dois mascotes brindando com taças de champanhe, fogos estourando ao fundo, "Feliz Ano Novo! 2027". 12 s, 1080x1920, sem áudio (reels/reel-03-feliz-ano-novo.mp4, fonte modelo/reels/Reel03_AnoNovo.html). Ainda não agendado.
+- 2027-01-01 · Feliz Ano Novo (motion) · Os dois mascotes brindando com taças de champanhe, fogos estourando ao fundo, "Feliz Ano Novo! 2027". 12 s, 1080x1920, sem áudio (reels/reel-03-feliz-ano-novo.mp4, fonte modelo/reels/Reel03_AnoNovo.html). Publicado como Reel em 2026-12-31 às 13:05.
