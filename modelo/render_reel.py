@@ -10,7 +10,7 @@ M = pathlib.Path(__file__).parent
 F = '/home/claude/fontpkg/node_modules/@fontsource/%s/files/%s-latin-%s-normal.woff2'
 ff = ''.join(f"@font-face{{font-family:Poppins;font-weight:{w};src:url(file://{F % ('poppins','poppins',w)})}}" for w in (500, 600, 700, 800))
 ff += ''.join(f"@font-face{{font-family:Inter;font-weight:{w};src:url(file://{F % ('inter','inter',w)})}}" for w in (400, 500, 600))
-h = src.read_text().replace('/*FONTS*/', ff).replace('src="mascotes/', f'src="file://{M}/mascotes/')
+h = src.read_text().replace('/*FONTS*/', ff).replace('src="mascotes/', f'src="file://{M}/mascotes/').replace('url(fontes/', f'url(file://{M}/fontes/')
 tmp = out.with_suffix('.render.html'); tmp.write_text(h)
 FPS = 30
 with sync_playwright() as p:

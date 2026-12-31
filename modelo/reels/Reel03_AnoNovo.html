@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Motion: Feliz Ano Novo 2027 (brinde dos mascotes)</title>
+<!-- Motion 1080x1920, 30 fps. Gerado por ../render_reel.py chamando window.render(t).
+     Zona segura: textos entre x=90 e x=940 e acima de y=1620. -->
+<style>
+/*FONTS*/
+@font-face{font-family:Pacifico;src:url(fontes/pacifico-latin-400-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A1B45}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
+ background:radial-gradient(900px 800px at 50% 35%,#1E4FE0 0%,#12348f 45%,#0A1B45 100%)}
+canvas{position:absolute;left:0;top:0}
+.a{position:absolute;will-change:transform,opacity}
+.t{position:absolute;left:90px;width:850px;text-align:center;margin:0}
+.m{position:absolute;transform-origin:50% 100%}
+.m img{position:relative;z-index:2;display:block;width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.g{position:absolute;z-index:1;width:84px;height:250px;transform-origin:42px 190px}
+#ano{font:800 260px/1 Poppins,sans-serif;letter-spacing:-8px;background:linear-gradient(180deg,#FFFFFF 0%,#BFF3FF 45%,#3DD5F3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 34px rgba(5,14,45,.6))}
+.cta{display:inline-flex;align-items:center;background:#3DD5F3;color:#0A1B45;border-radius:999px;padding:20px 38px;font:700 38px Poppins,sans-serif}
+</style>
+</head>
+<body>
+<div id="st">
+<canvas id="fw" width="1080" height="1920"></canvas>
+<p class="t a" id="lbl" style="top:200px;font:600 30px Poppins;letter-spacing:8px;color:#C9D8FF">ECOSSISTEMA LEGIS</p>
+<h1 class="t a" id="tit" style="top:240px;font:400 116px/1.25 Pacifico;text-shadow:0 8px 30px rgba(5,14,45,.6)">Feliz Ano Novo!</h1>
+<p class="t a" id="ano" style="top:440px">2027</p>
+<p class="t a" id="sub" style="top:730px;font:500 38px/1.4 Poppins;color:#EAF1FF;text-shadow:0 4px 20px rgba(5,14,45,.6)">Que o novo ano traga diálogo, transparência e boas decisões para todos.</p>
+<div class="a" id="cta" style="left:90px;top:950px;width:850px;display:flex;align-items:center;justify-content:space-between"><span class="cta">legisvote360.com</span><span style="font:600 32px Poppins;color:#C9D8FF">@ecolegis360</span></div>
+
+<!-- Legibô à esquerda (espelhado, para olhar para o centro); robô à direita -->
+<div class="m" id="lb" style="left:80px;top:1080px;width:360px">
+ <svg class="g" id="g1" viewBox="0 0 84 250"></svg>
+ <img src="mascotes/legibo.png" alt="Legibô, mascote do Portal Legis">
+</div>
+<div class="m" id="lv" style="left:600px;top:1075px;width:345px">
+ <svg class="g" id="g2" viewBox="0 0 84 250"></svg>
+ <img src="mascotes/legisvote360.png" alt="Robô mascote do LegisVote360">
+</div>
+<canvas id="fx" width="1080" height="1920"></canvas>
+</div>
+<script>
+{
+const D=12;window.DURATION=D;
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, ob=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const cl=x=>Math.max(0,Math.min(1,x)), $=id=>document.getElementById(id);
+// taça de champanhe (SVG de traço + líquido dourado)
+const GL=`<defs><linearGradient id="ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A3"/><stop offset="1" stop-color="#F2B437"/></linearGradient></defs>
+<path d="M18 8 Q16 95 34 132 Q42 146 50 132 Q68 95 66 8 Z" fill="rgba(234,241,255,.22)" stroke="#EAF1FF" stroke-width="3.5" stroke-linejoin="round"/>
+<path class="liq" d="M20.5 40 Q19 98 35 128 Q42 140 49 128 Q65 98 63.5 40 Z" fill="url(#ch)"/>
+<g class="bub" fill="#FFF7DA"></g>
+<path d="M27 14 Q25 70 33 105" stroke="rgba(255,255,255,.7)" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M42 142 L42 228" stroke="#EAF1FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M20 236 Q42 224 64 236" stroke="#EAF1FF" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+for(const id of ['g1','g2'])$(id).innerHTML=GL;
+// posição da mão livre (ponto da haste da taça) em px dentro de cada mascote
+const HAND={g1:{x:31,y:262},g2:{x:54,y:242}};
+for(const k in HAND){const e=$(k);e.style.left=(HAND[k].x-42)+'px';e.style.top=(HAND[k].y-190)+'px'}
+// fogos: [t0, x, y, raio, cor, n]
+const FW=[[0.35,190,420,250,'61,213,243',56],[0.9,900,330,270,'255,200,87',60],[1.5,540,1000,220,'157,192,255',52],[2.0,160,900,210,'255,200,87',48],[2.5,930,860,220,'61,213,243',50],[3.1,300,250,230,'255,120,160',52],[3.7,800,560,210,'157,192,255',50],
+ [4.6,540,1150,260,'255,215,120',64],[4.9,190,360,260,'157,192,255',56],[5.2,890,380,260,'61,213,243',58],[5.9,130,760,200,'255,200,87',48],[6.5,950,700,210,'255,120,160',50],
+ [7.1,300,170,230,'61,213,243',54],[7.7,790,170,230,'255,200,87',54],[8.4,150,980,190,'61,213,243',46],[9.0,930,1000,200,'255,200,87',48],[9.6,110,1250,200,'157,192,255',50],[10.2,230,560,190,'255,120,160',46],[10.8,860,520,200,'61,213,243',48],[11.3,980,1280,190,'255,200,87',46]];
+let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=FW.map(f=>{seed=Math.round(f[0]*1000+f[1]);return Array.from({length:f[5]},(_,i)=>({a:i/f[5]*6.283+(rnd()-.5)*.08,s:.75+rnd()*.3,z:1.6+rnd()*2.2}))});
+const STARS=[];seed=99;for(let i=0;i<160;i++)STARS.push([rnd()*1080,rnd()*1920,.6+rnd()*1.8,rnd()*6.28]);
+const CONF=[];seed=7;for(let i=0;i<120;i++)CONF.push([rnd()*1080,rnd()*2200-300,rnd()*6.28,['#3DD5F3','#FFC857','#FFFFFF','#9DC0FF','#5B8CFF'][i%5],60+rnd()*90,4+rnd()*6]);
+function fireworks(c,t){c.clearRect(0,0,1080,1920);
+ for(const [x,y,r,ph] of STARS){c.fillStyle=`rgba(255,255,255,${.25+.25*Math.sin(t*2+ph)})`;c.beginPath();c.arc(x,y,r,0,7);c.fill();}
+ c.globalCompositeOperation='lighter';
+ FW.forEach((f,j)=>{const [t0,x,y,R,col]=f;const up=.55;
+  if(t>t0-up&&t<t0){const p=(t-(t0-up))/up,yy=1920+(y-1920)*io(p);c.strokeStyle=`rgba(${col},.8)`;c.lineWidth=4;c.beginPath();c.moveTo(x,yy);c.lineTo(x,yy+90);c.stroke();c.fillStyle=`rgba(255,255,255,.95)`;c.beginPath();c.arc(x,yy,5,0,7);c.fill();}
+  const tau=t-t0;if(tau<0||tau>1.8)return;const al=Math.pow(1-tau/1.8,1.4),ex=1-Math.exp(-3.2*tau);
+  if(tau<.4){const g=c.createRadialGradient(x,y,0,x,y,R*.9);g.addColorStop(0,`rgba(${col},${.6*(1-tau/.4)})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.fillRect(x-R,y-R,2*R,2*R);}
+  for(const q of P[j]){const d=R*q.s*ex,gy=55*tau*tau,px=x+Math.cos(q.a)*d,py=y+Math.sin(q.a)*d+gy,d0=R*q.s*(1-Math.exp(-3.2*Math.max(0,tau-.12)));
+   c.strokeStyle=`rgba(${col},${Math.min(1,al*1.1)})`;c.lineWidth=q.z*1.5;c.beginPath();c.moveTo(x+Math.cos(q.a)*d0,y+Math.sin(q.a)*d0+55*Math.max(0,tau-.12)**2);c.lineTo(px,py);c.stroke();
+   const tw=.6+.4*Math.sin(tau*40+q.a*9);c.fillStyle=`rgba(${col},${al*tw})`;c.shadowColor=`rgba(${col},1)`;c.shadowBlur=14;c.beginPath();c.arc(px,py,q.z*1.7,0,7);c.fill();c.shadowBlur=0;}
+ });c.globalCompositeOperation='source-over';}
+function win(t,a,b,f=.5){return Math.min(io(cl((t-a)/f)),1-io(cl((t-(b-f))/f)))}
+function show(id,t,a,dy=50,s0=1){const v=io(cl((t-a)/.6)),e=$(id);e.style.opacity=v;e.style.transform=`translateY(${(1-v)*dy}px) scale(${s0+(1-s0)*(a<0?1:(id==='ano'?ob(cl((t-a)/.7)):v))})`}
+const CLINK=4.6;
+window.render=function(t){
+ fireworks($('fw').getContext('2d'),t);
+ show('lbl',t,.3);show('tit',t,.5);show('ano',t,CLINK+.3,30,.4);show('sub',t,CLINK+1.1);show('cta',t,CLINK+2.0,30);
+ // entrada, aproximação, brinde, balanço
+ const inL=io(cl((t-.8)/1)),inR=io(cl((t-1)/1));
+ const lean=io(cl((t-(CLINK-1.4))/1.4))*(1-io(cl((t-(CLINK+.5))/.7)))  // inclina para o brinde e volta
+ const bump=Math.exp(-Math.pow((t-CLINK)/.08,2));             // impacto
+ const raise=io(cl((t-(CLINK+.6))/.6));                         // depois do brinde, taças erguidas
+ const bob=Math.sin(t*3)*8;
+ $('lb').style.transform=`translateX(${(1-inL)*-650+lean*42-bump*6}px) translateY(${bob}px) rotate(${lean*4}deg) scaleX(-1)`;
+ $('lv').style.transform=`translateX(${(1-inR)*650-lean*42+bump*6}px) translateY(${-bob}px) rotate(${-lean*4}deg)`;
+ // taças: no Legibô espelhado o giro se inverte na tela, então o mesmo -tilt aponta as duas para o centro
+ const tilt=lean*30-bump*6, up=raise*-26;
+ $('g1').style.transform=`translateY(${up}px) rotate(${-tilt}deg)`;
+ $('g2').style.transform=`translateY(${up}px) rotate(${-tilt}deg)`;
+ // bolhas subindo
+ for(const id of ['g1','g2']){const g=$(id).querySelector('.bub');let h='';for(let i=0;i<5;i++){const p=((t*.6+i/5)%1);h+=`<circle cx="${34+((i*7)%16)}" cy="${125-p*80}" r="${1.6+(i%2)}" opacity="${1-p}"/>`}g.innerHTML=h;}
+ // faíscas do brinde + confete
+ const c=$('fx').getContext('2d');c.clearRect(0,0,1080,1920);
+ const tau=t-CLINK;if(tau>0&&tau<1.2){const cx=532,cy=1150;c.globalCompositeOperation='lighter';for(let i=0;i<18;i++){const a=i/18*6.283,d=40+tau*230,al=1-tau/1.2;c.strokeStyle=`rgba(255,215,120,${al})`;c.lineWidth=4;c.beginPath();c.moveTo(cx+Math.cos(a)*d*.6,cy+Math.sin(a)*d*.6);c.lineTo(cx+Math.cos(a)*d,cy+Math.sin(a)*d);c.stroke();}
+  const g=c.createRadialGradient(cx,cy,0,cx,cy,160);g.addColorStop(0,`rgba(255,240,190,${.7*(1-tau/1.2)})`);g.addColorStop(1,'rgba(255,240,190,0)');c.fillStyle=g;c.fillRect(cx-160,cy-160,320,320);c.globalCompositeOperation='source-over';}
+ if(t>CLINK){for(const [x,y0,ph,col,v,s] of CONF){const y=y0+(t-CLINK)*v*3-200;if(y<-20||y>1940)continue;const xx=x+Math.sin(t*2+ph)*30;c.save();c.translate(xx,y);c.rotate(t*3+ph);c.fillStyle=col;c.globalAlpha=.9;c.fillRect(-s,-s/2,2*s,s);c.restore();}}
+};
+window.render(0);
+}
+</script>
+</body>
+</html>
