@@ -1,0 +1,69 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Feliz Ano Novo 2027</title>
+<style>
+@font-face{font-family:Pacifico;src:url(fontes/pacifico-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(file:///home/claude/fontpkg/node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(file:///home/claude/fontpkg/node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(file:///home/claude/fontpkg/node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+body{margin:0}
+#q{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 900px 650px at 50% 30%,#1E4FE0 0%,#12348f 45%,#0A1B45 100%);font-family:Inter,sans-serif;color:#fff}
+#q>canvas{position:absolute;left:0;top:0}
+.m{position:absolute}.m img{display:block;width:100%;position:relative}
+.m canvas{position:absolute}
+.t{position:absolute;left:0;right:0;text-align:center;margin:0}
+#ano{font:800 230px/1 Poppins;letter-spacing:-6px;background:linear-gradient(180deg,#FFFFFF 0%,#BFF3FF 45%,#3DD5F3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 30px rgba(5,14,45,.55))}
+</style>
+<div id="q">
+<canvas id="bg" width="1080" height="1350"></canvas>
+<p class="t" style="top:92px;font:600 25px Poppins;letter-spacing:7px;color:#C9D8FF">ECOSSISTEMA LEGIS</p>
+<h1 class="t" style="top:118px;font:400 120px/1.25 Pacifico;color:#fff;text-shadow:0 6px 30px rgba(5,14,45,.55)">Feliz Ano Novo!</h1>
+<p class="t" id="ano" style="top:278px">2027</p>
+<p class="t" style="top:530px;font:500 34px/1.42 Poppins;color:#EAF1FF">Que o novo ano traga diálogo, transparência<br>e boas decisões para todos.</p>
+<div class="m" id="a" style="left:110px;top:745px;width:360px"><img src="mascotes/legisvote360.png" alt=""></div>
+<div class="m" id="b" style="left:600px;top:745px;width:375px"><img src="mascotes/legibo.png" alt=""></div>
+<canvas id="fg" width="1080" height="1350"></canvas>
+<p class="t" style="bottom:46px;font:600 27px Poppins;color:#9DC0FF">@ecolegis360</p>
+</div>
+<script>
+let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647, r=(a,b)=>a+R()*(b-a);
+const b=bg.getContext('2d');
+// estrelas
+for(let i=0;i<120;i++){b.fillStyle=`rgba(255,255,255,${r(.2,.7)})`;b.beginPath();b.arc(r(0,1080),r(0,1350),r(.8,2.2),0,7);b.fill();}
+// fogos de artifício
+function burst(x,y,R0,col,n){b.save();b.globalCompositeOperation='lighter';
+ const g=b.createRadialGradient(x,y,0,x,y,R0*.5);g.addColorStop(0,`rgba(${col},.35)`);g.addColorStop(1,`rgba(${col},0)`);b.fillStyle=g;b.fillRect(x-R0,y-R0,2*R0,2*R0);
+ for(let i=0;i<n;i++){const a=i/n*6.283+r(-.04,.04),L=R0*r(.75,1),x1=x+Math.cos(a)*L,y1=y+Math.sin(a)*L+L*.08;
+  const lg=b.createLinearGradient(x+Math.cos(a)*L*.25,y+Math.sin(a)*L*.25,x1,y1);lg.addColorStop(0,`rgba(${col},0)`);lg.addColorStop(1,`rgba(${col},.95)`);
+  b.strokeStyle=lg;b.lineWidth=r(2,3.5);b.lineCap='round';b.beginPath();b.moveTo(x+Math.cos(a)*L*.25,y+Math.sin(a)*L*.25);b.quadraticCurveTo(x+Math.cos(a)*L*.7,y+Math.sin(a)*L*.7,x1,y1);b.stroke();
+  b.fillStyle=`rgba(${col},1)`;b.shadowColor=`rgba(${col},1)`;b.shadowBlur=12;b.beginPath();b.arc(x1,y1,r(2.5,4.5),0,7);b.fill();b.shadowBlur=0;}
+ b.restore();}
+burst(55,80,88,'61,213,243',30);burst(1025,75,90,'255,200,87',32);burst(70,790,70,'255,200,87',24);burst(1010,860,70,'157,192,255',24);
+// palco com brilho
+const pg=b.createRadialGradient(540,1190,40,540,1190,560);pg.addColorStop(0,'rgba(61,213,243,.35)');pg.addColorStop(1,'rgba(61,213,243,0)');b.save();b.translate(0,0);b.fillStyle=pg;b.fillRect(0,900,1080,450);b.restore();
+b.fillStyle='rgba(10,27,69,.55)';b.beginPath();b.ellipse(540,1240,520,70,0,0,7);b.fill();
+b.strokeStyle='rgba(61,213,243,.6)';b.lineWidth=3;b.beginPath();b.ellipse(540,1240,520,70,0,3.3,6.12);b.stroke();
+for(const [x,w] of [[290,170],[790,170]]){b.save();b.translate(x,1228);b.scale(1,.16);const g=b.createRadialGradient(0,0,10,0,0,w);g.addColorStop(0,'rgba(5,14,45,.7)');g.addColorStop(1,'rgba(5,14,45,0)');b.fillStyle=g;b.fillRect(-w,-w,2*w,2*w);b.restore();}
+// chapéus de festa
+function cone(){const k=document.createElement('canvas');k.width=520;k.height=640;const c=k.getContext('2d');c.scale(2,2);
+ const p=new Path2D('M30 270 L130 40 L230 270 Q130 300 30 270Z');
+ const g=c.createLinearGradient(40,0,220,0);g.addColorStop(0,'#3a6cff');g.addColorStop(.5,'#1E4FE0');g.addColorStop(1,'#0f2f9c');c.fillStyle=g;c.fill(p);
+ c.save();c.clip(p);c.fillStyle='#3DD5F3';for(let i=0;i<5;i++){c.beginPath();c.moveTo(-40,95+i*52);c.lineTo(300,45+i*52);c.lineTo(300,63+i*52);c.lineTo(-40,113+i*52);c.fill();}
+ c.fillStyle='rgba(255,255,255,.9)';for(let i=0;i<14;i++){c.beginPath();c.arc(r(50,210),r(90,265),r(2.5,4),0,7);c.fill();}
+ const sh=c.createLinearGradient(30,0,230,0);sh.addColorStop(0,'rgba(255,255,255,.25)');sh.addColorStop(.45,'rgba(255,255,255,0)');sh.addColorStop(1,'rgba(0,0,30,.35)');c.fillStyle=sh;c.fillRect(0,0,260,320);c.restore();
+ c.strokeStyle='#FFC857';c.lineWidth=14;c.lineCap='round';c.beginPath();c.moveTo(34,272);c.quadraticCurveTo(130,300,226,272);c.stroke();
+ for(let i=0;i<16;i++){const a=i/16*6.283;c.strokeStyle=i%2?'#FFC857':'#FFE3A0';c.lineWidth=6;c.beginPath();c.moveTo(130,38);c.lineTo(130+Math.cos(a)*24,38+Math.sin(a)*24);c.stroke();}
+ c.fillStyle='#FFD776';c.beginPath();c.arc(130,38,12,0,7);c.fill();return k;}
+const C=cone();
+// (cx,cy)=centro da base do chapéu na imagem natural, w=largura da base natural
+function put(id,natW,cx,cy,w,rot){const el=document.getElementById(id),W=parseFloat(el.style.width),k=W/natW,sc=w*k/200;
+ const c=document.createElement('canvas');c.width=520;c.height=640;c.getContext('2d').drawImage(C,0,0);
+ c.style.cssText=`width:260px;height:320px;left:${cx*k-130}px;top:${cy*k-285}px;transform-origin:130px 285px;transform:rotate(${rot}deg) scale(${sc});filter:drop-shadow(0 6px 6px rgba(5,14,45,.45))`;el.append(c);}
+put('a',590,300,60,230,-12);
+put('b',620,330,120,230,10);
+// frente: confete e serpentinas
+const f=fg.getContext('2d');const cols=['#3DD5F3','#FFC857','#FFFFFF','#9DC0FF','#5B8CFF'];
+for(let i=0;i<170;i++){const x=r(0,1080),y=r(20,1300);
+ if(y>80&&y<620&&x>60&&x<1020)continue; if(y>700&&y<1240&&((x>120&&x<470)||(x>600&&x<975)))continue; if(y>1270&&x>380&&x<700)continue;
+ f.save();f.translate(x,y);f.rotate(r(0,6.28));f.fillStyle=cols[i%5];f.globalAlpha=r(.6,1);if(i%3)f.fillRect(-r(4,7),-r(2,4),r(8,14),r(4,8));else{f.beginPath();f.arc(0,0,r(3,6),0,7);f.fill();}f.restore();}
+function serp(x,y,len,col,ph){f.strokeStyle=col;f.lineWidth=5;f.lineCap='round';f.beginPath();for(let t=0;t<=1;t+=.01){const px=x+Math.sin(t*14+ph)*14+t*len*.25,py=y+t*len;t?f.lineTo(px,py):f.moveTo(px,py);}f.stroke();}
+serp(30,900,300,'#3DD5F3',0);serp(1030,960,260,'#FFC857',1.5);
+</script></html>
