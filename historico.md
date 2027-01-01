@@ -35,9 +35,20 @@ Mascotes oficiais (desde 22/12/2026): use em todas as artes os PNGs de modelo/ma
 - 2027-01-04 · Dica do Vereador · Aparte: como intervir no discurso de um colega (layout Aparte) · LegisVote360
 - Obs.: layouts gerados por modelo/gerar_layouts_semana3.py e renderizados com modelo/render_semana3.py
 
+## Semana de 05 a 11/01/2027
+- 2027-01-05 · Por dentro do LegisVote360 · Voto eletrônico: cada vereador vota pelo tablet (layout VotoTablet) · LegisVote360
+- 2027-01-06 · Transparência · Transparência é uma via de mão dupla: a Câmara publica, o cidadão acompanha (Portal Legis) (layout TransparenciaMaoDupla) · Legibô
+- 2027-01-07 · Legibô explica · Maioria simples x maioria absoluta (layout MaioriaSimplesAbsoluta) · Legibô
+- 2027-01-08 · Solução Inteligente · Resultado só no anúncio → Painel ao Vivo no telão (layout PlacarTelao) · LegisVote360
+- 2027-01-09 · Checklist · Antes de subir à tribuna: 5 dicas (layout ChecklistTribuna) · LegisVote360
+- 2027-01-10 · Conversa · Qual momento da sessão pesa mais? A tribuna / B votação (layout EnqueteMomento) · os dois
+- 2027-01-11 · Dica do Vereador · Pedido de vista (layout PedidoVista) · LegisVote360
+- Obs.: layouts gerados por modelo/gerar_layouts_semana4.py e renderizados com modelo/render_semana4.py
+
 ## Reels (motions com os mascotes)
 - reel-01-conheca-o-time.mp4 · Apresentação dos mascotes: LegisVote360 no plenário (voto eletrônico, Painel ao Vivo, tribuna pelo celular, controle de quórum) e Legibô no Portal Legis (transparência, acesso do cidadão). 14 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel01_Time.html, gerado com modelo/render_reel.py. Agendado para 2026-12-23 às 18:00.
 - reel-02-ordem-do-dia.mp4 · Legibô explica a Ordem do Dia (parte da sessão em que as matérias são discutidas e votadas), com o LegisVote360 na votação (voto eletrônico, Painel ao Vivo) e dica do Regimento Interno. Feito só com os mascotes porque prints/ não tinha páginas. 16 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel02_OrdemDoDia.html. Agendado para 2026-12-30 às 18:00.
+- reel-04-sessao-extraordinaria.mp4 · Legibô explica o que é sessão extraordinária (convocada além das sessões ordinárias, só com a pauta convocada; quem convoca e como: Lei Orgânica e Regimento Interno), com o LegisVote360 e chamada para legisvote360.com. Feito só com os mascotes porque prints/ não tinha páginas. 16 s, 1080x1920, sem áudio. Fonte: modelo/reels/Reel04_SessaoExtraordinaria.html. Agendado para 2027-01-06 às 18:00.
 
 Cadência: 1 Reel por semana, na quarta às 18:00. A partir de agora, os Reels apresentam as páginas do sistema a partir dos prints em prints/ (veja prints/README.md).
 
